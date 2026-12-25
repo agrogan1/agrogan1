@@ -5,9 +5,7 @@
 - 🌱 I’m trying to figure out new ways to share and disseminate the research that the Teams that I am a part of do.
     - [ArcGIS StoryMaps](https://arcg.is/0uzKv)
     - [`closeread` *scrollytelling*](https://agrogan1.github.io/closeread/)
-- 🌱 I am trying to improve my knowledge of causal inference
-    - [https://agrogan1.github.io/teaching/spruce/spruce.html](https://agrogan1.github.io/teaching/spruce/spruce.html)
-    - [https://agrogan.shinyapps.io/causality/](https://agrogan.shinyapps.io/causality/)
+- 🌱 I am trying to improve my knowledge of causal inference:  [https://agrogan.shinyapps.io/causality/](https://agrogan.shinyapps.io/causality/)
 
 <!---
 agrogan1/agrogan1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
